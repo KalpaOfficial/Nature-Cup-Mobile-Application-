@@ -1,0 +1,50 @@
+<resources>
+    <!-- Welcome Screen -->
+    <string name="app_name">Nature Cup</string>
+    <string name="welcome_button">Take a slip</string>
+
+    <!-- Onboarding Screens -->
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="signup_prompt">Don\'t have an account? Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <!-- Signup Screen -->
+    <string name="signup_title">Create Account</string>
+    <string name="name_hint">Full Name</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="login_prompt">Already have an account? Login</string>
+
+    <!-- Home Screen -->
+    <string name="coffee_category">Coffee</string>
+    <string name="tea_category">Tea</string>
+    <string name="search_hint">Search drinks...</string>
+
+    <!-- Item Details -->
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="description">Description</string>
+    <string name="price">Price</string>
+
+    <!-- Checkout -->
+    <string name="checkout">Checkout</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="total">Total</string>
+    <string name="place_order">Place Order</string>
+
+    <!-- Favorites -->
+    <string name="favorites">Favorites</string>
+    <string name="empty_favorites">You haven\'t added any favorites yet</string>
+
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="cart">Cart</string>
+    <!-- You should already have favorites and checkout from previous steps -->
+    <!-- You should already have favorites and checkout from previous steps -->
+</resources>

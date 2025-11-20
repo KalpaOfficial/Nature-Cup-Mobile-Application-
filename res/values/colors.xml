@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Color (60%) -->
+    <color name="primary">#4E342E</color>  <!-- Dark brown -->
+    <color name="primary_variant">#7B5E57</color>
+
+    <!-- Secondary Color (30%) -->
+    <color name="secondary">#D7CCC8</color>  <!-- Light beige -->
+    <color name="secondary_variant">#A1887F</color>
+
+    <!-- Accent Color (10%) -->
+    <color name="accent">#FF5722</color>  <!-- Orange -->
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="light_gray">#F5F5F5</color>
+</resources>
